@@ -1,0 +1,9 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+numpy
+pillow
+scikit-learn
+joblib
+python-multipart
+pytest>=8.0
+httpx>=0.27
